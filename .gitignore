@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# venv
+.venv/
+venv/
+env/
+
+# VSCode
+.vscode/
+
+# data
+data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
